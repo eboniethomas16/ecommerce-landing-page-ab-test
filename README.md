@@ -243,7 +243,7 @@ Calculated margin of error: approximately **±2.87 percentage points**.
 ### 95% confidence interval
 
 $$
-CI_{95\%} = \Delta \pm ME
+CI_{\text{95\%}} = \Delta \pm ME
 $$
 
 The estimated reduction lies within a 95% confidence interval of **2.22 to 7.97 percentage points** (rounded).

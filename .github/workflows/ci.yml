@@ -14,7 +14,10 @@ permissions:
 jobs:
   quality:
     name: Test and lint
-    runs-on: ubuntu-latest
+    runs-on: 
+      defaults:
+        run:
+          working-directory: pipeline-api
 
     steps:
       - name: Checkout repository
@@ -75,7 +78,7 @@ jobs:
       - name: Build and publish Docker image
         uses: docker/build-push-action@v7
         with:
-          context: .
+          context: ./pipeline-api
           push: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}

@@ -1,2 +1,2 @@
 def test_ci_catches_errors():
-    assert 2 + 2 == 5
+    assert 2 + 2 == 4

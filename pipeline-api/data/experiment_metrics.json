@@ -1,0 +1,12 @@
+{
+  "experiment_id": "home-vs-lander-1",
+  "baseline_landing_page": "/home",
+  "variant_landing_page": "/lander-1",
+  "utm_source": "gsearch",
+  "utm_campaign": "nonbrand",
+  "end_date_exclusive": "2012-07-28",
+  "bounce_rate_reduction_pp": 5.098677049,
+  "relative_bounce_reduction_pct": 8.740037004,
+  "ci95_lower_pp": 2.224830738,
+  "ci95_upper_pp": 7.972523361
+}

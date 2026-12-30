@@ -1,0 +1,17 @@
+<!-- This tells Docker to exclude unnecessary files from its build context, including your virtual environment, raw data and local configuration. -->
+.venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.ipynb
+.env
+.env.*
+!.env.example
+
+data/raw/
+data/*.csv
+data/processed/*
+!data/processed/ab_effect_estimate.csv

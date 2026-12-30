@@ -14,10 +14,11 @@ permissions:
 jobs:
   quality:
     name: Test and lint
-    runs-on: 
-      defaults:
-        run:
-          working-directory: pipeline-api
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: pipeline-api
 
     steps:
       - name: Checkout repository
